@@ -28,7 +28,7 @@ Từ lần sau, bạn mở app như bình thường.
 1. Tải `mygrammar-chrome.zip` và giải nén. Đặt thư mục `mygrammar-chrome` ở chỗ bạn sẽ không xóa, ví dụ trong Documents (Tài liệu).
 2. Mở trang `chrome://extensions` (Edge: `edge://extensions`): chép địa chỉ này vào thanh địa chỉ rồi nhấn Enter.
 3. Bật **Developer mode** (Chế độ dành cho nhà phát triển).
-4. Bấm **Load unpacked** (Tải tiện ích đã giải nén) và chọn thư mục `mygrammar-chrome`.
+4. Bấm **Load unpacked** (Tải tiện ích đã giải nén) và chọn thư mục `mygrammar-chrome`. Trên Windows, giải nén có thể tạo hai thư mục trùng tên lồng nhau: hãy chọn thư mục có file `manifest.json` nằm ngay bên trong.
 5. Bấm hình mảnh ghép cạnh thanh địa chỉ và ghim **myAgent**. Đó là tên của tiện ích myGrammar trong trình duyệt.
 
 Đừng xóa hoặc đổi chỗ thư mục sau khi cài, vì trình duyệt đọc tiện ích từ đó.
@@ -37,7 +37,7 @@ Từ lần sau, bạn mở app như bình thường.
 
 ## Dùng AI
 
-Đăng nhập bằng tài khoản [web5days.com](https://web5days.com/register) trong phần Cài đặt để dùng AI của W5D. Bạn cũng có thể dùng Ollama trên máy hoặc API key riêng.
+Đăng nhập bằng tài khoản [web5days.com](https://web5days.com/register) trong phần Cài đặt để dùng AI của W5D (đang thử nghiệm, có thể tạm ngừng). Bạn cũng có thể dùng Ollama trên máy hoặc API key riêng.
 
 ## Gặp lỗi
 
